@@ -1,0 +1,26 @@
+[
+  {
+    "id": "doc-01",
+    "hospital_id": "hosp-01",
+    "name": "Dr. Anvar Karimov",
+    "specialty": "Terapevt",
+    "username": "anvar_karimov",
+    "password": "password123"
+  },
+  {
+    "id": "doc-02",
+    "hospital_id": "hosp-02",
+    "name": "Dr. Shaxnoza Alimova",
+    "specialty": "Kardiolog",
+    "username": "shaxnoza_a",
+    "password": "password123"
+  },
+  {
+    "id": "doc-e3e89d09",
+    "hospital_id": "hosp-73a84e4b",
+    "name": "Ali Saparov",
+    "specialty": "Jarrox",
+    "username": "ali_saparov",
+    "password": "123456"
+  }
+]

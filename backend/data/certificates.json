@@ -1,0 +1,26 @@
+[
+  {
+    "id": "c97a078c-ae1a-44a8-8b3b-42dabe3adcb7",
+    "doctor_id": "doc-01",
+    "hospital_id": "hosp-01",
+    "patient_name": "Eshmat Toshmatov",
+    "diagnosis": "Diariya",
+    "start_date": "2026-05-20",
+    "end_date": "2026-06-01",
+    "notes": "",
+    "created_at": "2026-06-01T19:07:15.514822",
+    "status": "active"
+  },
+  {
+    "id": "6fbead2c-ec08-4de3-ac53-b6e5e909ed1a",
+    "doctor_id": "doc-e3e89d09",
+    "hospital_id": "hosp-73a84e4b",
+    "patient_name": "Qudrat Abduvahobov",
+    "diagnosis": "Ko'richak jarroxlik amaliyoti",
+    "start_date": "2026-05-21",
+    "end_date": "2026-06-02",
+    "notes": "",
+    "created_at": "2026-06-01T19:13:43.655844",
+    "status": "active"
+  }
+]
